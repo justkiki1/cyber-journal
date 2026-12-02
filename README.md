@@ -18,3 +18,5 @@ Splunk Enterprise, VirtualBox, Wireshark
 - [Week 3: What I learned from the Splunk investigation courses](week-03-splunk-investigation-courses.md)
 - - [Week 4: My first Python script for SOC work](week-04-first-python-script.md)
 - 
+## Certificates
+- Introduction to Digital Forensics, Centri (December 2026), Credential ID 741551282
