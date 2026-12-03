@@ -36,5 +36,5 @@ Top 10 IPs by failed logins:
 
 ## Next steps
 - Read real log data exported from Splunk (BOTS v1).
-- Check IP addresses on VirtualTotal and AbuseIPDB.
+- Check IP addresses on VirusTotal and AbuseIPDB.
 - Save a ranked CSV of the results.
